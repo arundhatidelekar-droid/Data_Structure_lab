@@ -1,0 +1,32 @@
+#include <stdio.h>
+
+int main()
+{
+    int a[10] = {10, 20, 30, 40};
+    int i, pos, num, n = 4;
+
+    printf("Enter position: ");
+    scanf("%d", &pos);
+
+    printf("Enter number: ");
+    scanf("%d", &num);
+
+    for(i = n; i >= pos; i--)
+    {
+        a[i] = a[i-1];
+    }
+
+   a[pos] = num; 
+    n++;
+
+    printf("Array: ");
+    for(i = 0; i < n; i++)
+        printf("%d ", a[i]);
+
+    return 0;
+}
+
+//OUTPUT
+Enter position: 3
+Enter number: 90
+Array: 10 20 30 90 40
